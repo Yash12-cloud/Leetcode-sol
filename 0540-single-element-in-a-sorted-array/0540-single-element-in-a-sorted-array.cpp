@@ -25,7 +25,7 @@ public:
             else if(mid%2 == 0 and nums[mid] != nums[mid+1]){//even
                 high = mid-1;
             }
-            else if(mid%2 != 0 and nums[mid] == nums[mid-1]){ // odd
+            else if(mid%2 != 0 and nums[mid] == nums[mid-1]){// odd
                 low = mid+1;
             }
             else{
