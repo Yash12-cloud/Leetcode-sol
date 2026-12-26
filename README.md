@@ -204,6 +204,7 @@
 | [0198-house-robber](https://github.com/Yash12-cloud/Leetcode-sol/tree/main/0198-house-robber/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/Yash12-cloud/Leetcode-sol/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0486-predict-the-winner](https://github.com/Yash12-cloud/Leetcode-sol/tree/main/0486-predict-the-winner/) | Medium |
+| [0688-knight-probability-in-chessboard](https://github.com/Yash12-cloud/Leetcode-sol/tree/main/0688-knight-probability-in-chessboard/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Yash12-cloud/Leetcode-sol/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/Yash12-cloud/Leetcode-sol/tree/main/1155-number-of-dice-rolls-with-target-sum/) | Medium |
 ## Combinatorics
